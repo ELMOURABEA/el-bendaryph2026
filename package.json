@@ -1,0 +1,11 @@
+{
+  "name": "el-bendary-official-live",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "serve .",
+    "build": "echo 'Static site - no build needed'",
+    "start": "serve . -l 3000"
+  },
+  "dependencies": {}
+}

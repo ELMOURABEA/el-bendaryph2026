@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صيدليات البنداري | EL BENDARY Since 1980 - 46 سنة ثقة</title>
+<meta name="description" content="أكبر سلسلة صيدليات في الغربية - 11 فرع - توصيل 24 ساعة - منتجات أصلية 100%">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif}
+body{background:#f7f7f8;color:#111}
+.topbar{background:#111;color:#fff;text-align:center;padding:8px;font-size:13px;font-weight:700}
+.topbar b{color:#ff2a2a}
+header{background:#fff;position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.header-inner{max-width:1200px;margin:auto;display:flex;align-items:center;gap:16px;padding:12px 16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-badge{width:52px;height:52px;background:#E30613;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:28px;font-weight:900}
+.logo-text{line-height:1}
+.logo-text strong{font-size:20px;display:block}
+.logo-text span{font-size:11px;color:#888;font-weight:700}
+.search{flex:1;min-width:220px;background:#f1f1f3;border-radius:999px;padding:11px 18px;display:flex;gap:8px;align-items:center}
+.search input{border:0;background:transparent;outline:0;width:100%;font-size:14px}
+.btn{border:0;cursor:pointer;border-radius:999px;padding:10px 18px;font-weight:800}
+.btn-dark{background:#111;color:#fff}
+.btn-red{background:#E30613;color:#fff}
+.btn-outline{background:#fff;border:1.5px solid #eee}
+nav{max-width:1200px;margin:auto;display:flex;gap:8px;padding:0 16px 12px;overflow:auto}
+nav a{white-space:nowrap;background:#f1f1f3;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700;text-decoration:none;color:#111}
+nav a.active{background:#111;color:#fff}
+nav a.hot{background:#E30613;color:#fff}
+.hero{max-width:1200px;margin:16px auto;padding:0 16px}
+.slider{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:16/7;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.15)}
+.slider img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:0;transition:opacity .6s}
+.slider img.active{opacity:1;position:relative}
+.dots{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:6px;z-index:5}
+.dot{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.6);border:0;cursor:pointer}
+.dot.active{background:#fff;width:26px;border-radius:999px}
+.badge46{position:absolute;top:14px;right:14px;background:#E30613;color:#fff;padding:8px 12px;border-radius:999px;font-weight:900;font-size:13px;z-index:5}
+.section{max-width:1200px;margin:22px auto;padding:0 16px}
+.section h2{font-size:22px;margin-bottom:4px}
+.section p.sub{color:#666;font-size:13px;margin-bottom:14px}
+.offers-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:800px){.offers-grid{grid-template-columns:repeat(2,1fr)} .slider{aspect-ratio:4/3}}
+.offer{border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.08);cursor:pointer}
+.offer img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.offer-body{padding:12px}
+.offer-body b{font-size:14px;display:block}
+.offer-body span{font-size:12px;color:#E30613;font-weight:800}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:800px){.products{grid-template-columns:repeat(2,1fr)}}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.06);padding:12px}
+.card-img{height:120px;background:#f8f0f0;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:38px}
+.available{color:#0a9a4a;font-size:12px;font-weight:800}
+.card h3{font-size:14px;margin:6px 0;line-height:1.4;min-height:40px}
+.cat{font-size:11px;background:#111;color:#fff;padding:3px 8px;border-radius:999px}
+.price{color:#E30613;font-size:20px;font-weight:900;margin:8px 0 2px}
+.price small{color:#888;font-size:11px;font-weight:400;display:block}
+.add{width:100%;background:#111;color:#fff;border:0;padding:10px;border-radius:999px;font-weight:800;cursor:pointer;margin-top:8px}
+.banner{background:#111;color:#fff;border-radius:20px;padding:22px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.banner h3{font-size:20px}
+.banner p{color:#ccc;font-size:13px}
+footer{background:#111;color:#ddd;margin-top:30px}
+.footer-inner{max-width:1200px;margin:auto;padding:28px 16px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:20px}
+@media(max-width:800px){.footer-inner{grid-template-columns:1fr 1fr}}
+footer h4{color:#fff;margin-bottom:10px}
+footer a{display:block;color:#bbb;text-decoration:none;font-size:13px;margin-bottom:7px}
+.footer-bottom{border-top:1px solid #333;text-align:center;padding:16px;font-size:12px}
+.chat-float{position:fixed;bottom:18px;left:18px;z-index:99;width:58px;height:58px;border-radius:50%;background:#E30613;color:#fff;border:0;font-size:24px;box-shadow:0 8px 20px rgba(227,6,19,.4);cursor:pointer}
+.popup{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:100;padding:16px}
+.popup.show{display:flex}
+.popup-card{background:#fff;border-radius:20px;padding:24px;max-width:360px;width:100%;text-align:center}
+.popup-card input{width:100%;padding:12px;border:1.5px solid #eee;border-radius:12px;margin-bottom:10px;font-size:14px}
+.cart-count{background:#E30613;color:#fff;border-radius:999px;padding:1px 7px;font-size:11px}
+</style>
+</head>
+<body>
+<div class="topbar">توصيل 24 ساعة &nbsp;•&nbsp; <b>Hotline 01200400094</b> &nbsp;•&nbsp; 11 فرع - منذ 1980</div>
+<header><div class="header-inner">
+<div class="logo"><div class="logo-badge">ب</div><div class="logo-text"><strong>صيدليات البنداري</strong><span>EL BENDARY • Since 1980 • 46 سنة ثقة</span></div></div>
+<div class="search">🔍 <input placeholder="ابحث عن دواء أو منتج... مثال: Panadol - Garnier - Capixy"></div>
+<button class="btn btn-outline">👤 حسابي</button>
+<button class="btn btn-dark" onclick="showCart()">🛒 السلة <span class="cart-count" id="cartCount">0</span></button>
+</div>
+<nav>
+<a class="active">61 قسم</a><a class="hot">🔥 العروض</a><a>التأمين الطبي</a><a>ارفع روشتة Rx</a><a>العناية بالشعر</a><a>العناية بالبشرة</a><a>الأطفال</a><a>الفيتامينات</a>
+</nav></header>
+
+<div class="hero">
+<div class="slider" id="slider">
+<div class="badge46">46 سنة بنداري • Since 1980</div>
+<img src="public/offers/capixy.jpg" class="active" alt="Capixy Buy 2 Get 1">
+<img src="public/offers/coco.jpg" alt="COCO">
+<img src="public/offers/garnier.jpg" alt="Garnier 270">
+<img src="public/offers/narji.jpg" alt="NARJI">
+<img src="public/offers/root-to-end.jpg" alt="Root To End">
+<img src="public/offers/telofill.jpg" alt="Telofill">
+<img src="public/offers/superkids-blue.jpg" alt="Super Kids 46 years">
+<div class="dots" id="dots"></div>
+</div>
+</div>
+
+<div class="section"><h2>🔥 عروض الصيف من البنداري</h2><p class="sub">عروض حقيقية من صيدليات البنداري - اضغط على أي عرض لعرض التفاصيل</p>
+<div class="offers-grid">
+<div class="offer"><img src="public/offers/capixy.jpg"><div class="offer-body"><b>Capixy - انسي مشاكل شعرك</b><span>اشتري 2 واحصل على 1 مجاناً</span></div></div>
+<div class="offer"><img src="public/offers/coco.jpg"><div class="offer-body"><b>COCO - نعومة من أول استخدام</b><span>White Paste 30 ج.م • Wax 95 ج.م</span></div></div>
+<div class="offer"><img src="public/offers/garnier.jpg"><div class="offer-body"><b>Garnier - بشرة مثالية</b><span>270 ج.م فقط</span></div></div>
+<div class="offer"><img src="public/offers/narji.jpg"><div class="offer-body"><b>NARJI Lotion - ضد تساقط الشعر</b><span>اشتري 1 واحصل على 50% خصم</span></div></div>
+<div class="offer"><img src="public/offers/root-to-end.jpg"><div class="offer-body"><b>Root To End - صيفك يبدأ من شعرك</b><span>اشتري 1 واحصل على 1</span></div></div>
+<div class="offer"><img src="public/offers/telofill.jpg"><div class="offer-body"><b>Telofill - العز الصح لجمالك</b><span>اشتري 1 واحصل على 1</span></div></div>
+<div class="offer"><img src="public/offers/superkids-blue.jpg"><div class="offer-body"><b>Super Kids - 46 سنة بنداري</b><span>عناية الأطفال</span></div></div>
+<div class="offer"><img src="public/offers/superkids-pink.jpg"><div class="offer-body"><b>Super Kids - مجموعة كاملة</b><span>شامبو + كريم + سبراي</span></div></div>
+</div></div>
+
+<div class="section"><div class="banner"><div><h3>توصيل مجاني خلال 45 دقيقة</h3><p>اطلب الآن من أقرب فرع - 11 فرع - توصيل 24 ساعة - منتجات أصلية 100%</p></div><button class="btn btn-red" onclick="openPopup()">اطلب الآن - خصم 10% على أول طلب</button></div></div>
+
+<div class="section"><h2>الأكثر مبيعاً في البنداري</h2><p class="sub">أكثر من 22 ألف منتج أصلي - السعر شامل الضريبة</p>
+<div class="products" id="products"></div></div>
+
+<footer><div class="footer-inner">
+<div><div style="display:flex;gap:10px;align-items:center"><div class="logo-badge">ب</div><div><strong style="color:#fff;font-size:18px">صيدليات البنداري</strong><div style="font-size:11px">EL BENDARY • Since 1980</div></div></div><p style="margin-top:12px;font-size:13px;line-height:1.7">أكبر سلسلة صيدليات في الغربية - 11 فرع - توصيل 24 ساعة - منتجات أصلية - استشارات مجانية<br>www.bendaryph.com • 01200400094</p><p>💚 واتساب &nbsp; 📸 انستجرام &nbsp; 👍 فيسبوك</p></div>
+<div><h4>المساعدة</h4><a>شركات التأمين</a><a>المدونة الطبية</a><a>شات العملاء</a><a>تتبع طلبك</a></div>
+<div><h4>تسوق</h4><a>كل المنتجات</a><a>ارفع روشتة Rx</a><a>العروض</a><a>الماركات</a></div>
+<div><h4>عن البنداري</h4><a>من نحن Since 1980</a><a>رؤيتنا ورسالتنا</a><a>سياسة الخصوصية والشروط</a><a>الفروع</a></div>
+</div>
+<div class="footer-bottom">© 2026 El-Bendary Pharmacies - Powered by MoSTa-ChaT® &nbsp;•&nbsp; صيدليات البنداري - دايماً أقرب لك #صيدليات_البنداري_دايما_أقرب_لك</div>
+</footer>
+
+<button class="chat-float" title="MoSTa-ChaT®">💬</button>
+
+<div class="popup" id="popup"><div class="popup-card"><h3>احصل على 10% خصم على أول طلب</h3><p style="color:#666;font-size:13px;margin:8px 0 14px">سجل اسمك ورقمك واحصل على الخصم فوراً</p><input placeholder="الاسم"><input placeholder="رقم الهاتف"><button class="btn btn-red" style="width:100%" onclick="closePopup()">احصل على الخصم</button><button class="btn" onclick="closePopup()" style="margin-top:8px">تخطي</button><p style="font-size:11px;color:#999;margin-top:10px">سياسة الخصوصية متوفرة في صفحة الشروط والأحكام</p></div></div>
+
+<script>
+const products=[
+{name:"Capixy Hair Fertilizer Serum",cat:"العناية بالشعر",price:"385.00",emoji:"🧴"},
+{name:"COCO White Paste - Passion Fruit",cat:"العناية الشخصية",price:"30.00",emoji:"🌸"},
+{name:"Garnier Vitamin C Sorbet Cream",cat:"العناية بالبشرة",price:"270.00",emoji:"🍊"},
+{name:"NARJI Anti Hair Loss Lotion",cat:"تساقط الشعر",price:"320.00",emoji:"💧"},
+{name:"Root To End Shampoo",cat:"العناية بالشعر",price:"245.00",emoji:"🧴"},
+{name:"Telofill Body Wash Candy",cat:"العناية بالجسم",price:"295.00",emoji:"🛁"},
+{name:"Super Kids Baby Shampoo Tear Free",cat:"الأطفال",price:"180.00",emoji:"👶"},
+{name:"Panadol Extra 24 Tablets",cat:"مسكنات",price:"161.45",emoji:"💊"},
+];
+let cart=0;
+const grid=document.getElementById('products');
+products.forEach(p=>{
+  const d=document.createElement('div');d.className='card';
+  d.innerHTML=`<div class="card-img">${p.emoji}</div><span class="available">● متاح</span><h3>${p.name}</h3><span class="cat">${p.cat}</span><div class="price">${p.price} ج.م<small>شامل الضريبة</small></div><button class="add" onclick="addToCart(this)">أضف للسلة +</button>`;
+  grid.appendChild(d);
+});
+function addToCart(btn){cart++;document.getElementById('cartCount').textContent=cart;btn.textContent='✓ تمت الإضافة';btn.style.background='#0a9a4a';setTimeout(()=>{btn.textContent='أضف للسلة +';btn.style.background='#111'},1200)}
+function showCart(){alert('سلة التسوق: '+cart+' منتج - الإجمالي يظهر عند إتمام الطلب - التوصيل مجاني خلال 45 دقيقة')}
+function openPopup(){document.getElementById('popup').classList.add('show')}
+function closePopup(){document.getElementById('popup').classList.remove('show')}
+setTimeout(openPopup, 4000);
+// Slider
+const imgs=[...document.querySelectorAll('#slider img')];const dotsEl=document.getElementById('dots');let cur=0;
+imgs.forEach((_,i)=>{const b=document.createElement('button');b.className='dot'+(i===0?' active':'');b.onclick=()=>go(i);dotsEl.appendChild(b)});
+function go(i){imgs[cur].classList.remove('active');dotsEl.children[cur].classList.remove('active');cur=i;imgs[cur].classList.add('active');dotsEl.children[cur].classList.add('active')}
+setInterval(()=>go((cur+1)%imgs.length),4000);
+</script>
+</body>
+</html>
