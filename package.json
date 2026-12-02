@@ -7,5 +7,7 @@
     "build": "echo 'Static site - no build needed'",
     "start": "serve . -l 3000"
   },
-  "dependencies": {}
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
 }
