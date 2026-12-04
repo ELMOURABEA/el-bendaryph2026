@@ -40,4 +40,4 @@ Only floating chat button + footer line "Powered by MoSTa-ChaT®" - No messy ads
 ### Logo:
 Updated to new El-Bendary logo from your images: EL BENDARY since 1980 - 46 years
 
-© 2026 El-Bendary Pharmacies - Powered by MoSTa-ChaT®
+© 2026 El-Bendary Pharmacies - Powered by MoSTa
