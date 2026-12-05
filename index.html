@@ -160,5 +160,9 @@ imgs.forEach((_,i)=>{const b=document.createElement('button');b.className='dot'+
 function go(i){imgs[cur].classList.remove('active');dotsEl.children[cur].classList.remove('active');cur=i;imgs[cur].classList.add('active');dotsEl.children[cur].classList.add('active')}
 setInterval(()=>go((cur+1)%imgs.length),4000);
 </script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
